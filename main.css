@@ -117,12 +117,13 @@ a {
   }
 
   a {
-    transition: font-variation-settings 150ms;
-  }
+    display: inline-block;
+    transform: scaleX(1);
+    transition: transform 0ms ease;
+    transform-origin: center;  }
 
   a:hover {
-    font-variation-settings: "wdth" 88, "wght" 430, "ital" 1, "CNTR" 0;
-    color: rgb(205, 205, 205);
+      transform: scaleX(-1);
   }
 }
 
